@@ -1,4 +1,4 @@
-/*
+
 class Solution {
     public int pivotIndex(int[] nums) {
         int n=nums.length;
@@ -18,7 +18,7 @@ class Solution {
         return -1;
     }
 }
-*/
+/*
 class Solution{
     public int pivotIndex(int[] nums){
         int n=nums.length;
@@ -37,3 +37,4 @@ class Solution{
         return -1;
     }
 }
+*/
